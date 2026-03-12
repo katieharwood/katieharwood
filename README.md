@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Katie 👋
 
-<!--
-**katieharwood/katieharwood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning strategist exploring AI-powered learning experiences.
 
-Here are some ideas to get you started:
+Recent experiments:
+• Emoji Decoder Ring (#SheBuilds)
+• Gemini Gem for neurodivergent vILT facilitation
+• Portfolio site
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Interested in:
+AI literacy | learning design | Building and Playing! --
+
+- 🔭 I’m currently working on ... Neuro-inclusive Custom GPT for a client to celebrate Neurodiversity Week!
+- 🌱 I’m currently learning ... vibe coding, Custom GPTs, Claude Code, Change Managment (ATD), Coaching Foundations (Co-Active Training Institute)
+- 💬 Ask me about Human-centered, AI-Forward Learning & Enablement
+- 📫 How to reach me: https://www.linkedin.com/in/katieharwood2/
+- 😄 Pronouns: she/her
+- ⚡ Fun fact: ... Former NCAA collegiate Athlete. I live at 8,700 ft in the Colorado mountains!
 -->
